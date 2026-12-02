@@ -56,5 +56,6 @@ cask "gcloud-cli"
 cask "ngrok"
 # Replacement for Docker Desktop
 cask "orbstack"
+cargo "cargo-xwin"
 uv "markitdown[all]"
 npm "corepack"
