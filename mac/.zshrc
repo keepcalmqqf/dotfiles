@@ -78,13 +78,3 @@ autoload -Uz compinit && compinit -C
 ## Completion scripts setup. Remove the following line to uninstall
 [[ -f /Users/mac/.dart-cli-completion/zsh-config.zsh ]] && . /Users/mac/.dart-cli-completion/zsh-config.zsh || true
 ## [/Completion]
-
-export PATH="/Users/mac/.shorebird/bin:$PATH"
-alias lceda-pro="/Applications/嘉立创EDA\(专业版\).app/Contents/MacOS/LCEDA-Pro"
-alias lceda-pro="/Applications/嘉立创EDA\(专业版\).app/Contents/MacOS/LCEDA-Pro"
-
-
-# Added by Antigravity CLI installer
-export PATH="/Users/mac/.local/bin:$PATH"
-alias lceda-pro="/Applications/嘉立创EDA\(专业版\).app/Contents/MacOS/LCEDA-Pro"
-alias lceda-pro="/Applications/嘉立创EDA\(专业版\).app/Contents/MacOS/LCEDA-Pro"
