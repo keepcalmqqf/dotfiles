@@ -78,3 +78,6 @@ autoload -Uz compinit && compinit -C
 ## Completion scripts setup. Remove the following line to uninstall
 [[ -f /Users/mac/.dart-cli-completion/zsh-config.zsh ]] && . /Users/mac/.dart-cli-completion/zsh-config.zsh || true
 ## [/Completion]
+
+# Added by Kiri: its docker and kiri commands (kiri setup --uninstall removes this)
+case ":$PATH:" in *":$HOME/.kiri/bin:"*) ;; *) export PATH="$PATH:$HOME/.kiri/bin" ;; esac

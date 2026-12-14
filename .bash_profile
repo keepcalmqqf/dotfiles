@@ -20,3 +20,6 @@ alias lceda-pro="/Applications/嘉立创EDA\(专业版\).app/Contents/MacOS/LCED
 export PATH="/Users/mac/.local/bin:$PATH"
 alias lceda-pro="/Applications/嘉立创EDA\(专业版\).app/Contents/MacOS/LCEDA-Pro"
 alias lceda-pro="/Applications/嘉立创EDA\(专业版\).app/Contents/MacOS/LCEDA-Pro"
+
+# Added by Kiri: its docker and kiri commands (kiri setup --uninstall removes this)
+case ":$PATH:" in *":$HOME/.kiri/bin:"*) ;; *) export PATH="$PATH:$HOME/.kiri/bin" ;; esac
