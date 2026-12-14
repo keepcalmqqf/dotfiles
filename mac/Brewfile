@@ -54,6 +54,5 @@ cask "1password-cli"
 cask "gcloud-cli"
 # Reverse proxy, secure introspectable tunnels to localhost
 cask "ngrok"
-cargo "cargo-xwin"
 uv "markitdown[all]"
 npm "corepack"
