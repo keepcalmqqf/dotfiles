@@ -81,3 +81,6 @@ autoload -Uz compinit && compinit -C
 
 # Added by Kiri: its docker and kiri commands (kiri setup --uninstall removes this)
 case ":$PATH:" in *":$HOME/.kiri/bin:"*) ;; *) export PATH="$PATH:$HOME/.kiri/bin" ;; esac
+
+# Added by CodeBuddy CN - shell command
+export PATH="/Users/mac/.codebuddy/bin:$PATH"
